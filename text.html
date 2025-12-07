@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Open Link Tool</title>
+</head>
+<body style="font-family: Arial; padding: 20px;">
+
+    <h2>Open any link</h2>
+
+    <input type="text" id="linkInput" placeholder="Enter URL exactly" 
+           style="width: 300px; padding: 8px;">
+
+    <button onclick="openLink()"
+            style="padding: 8px 15px; margin-left: 10px;">
+        Open Link
+    </button>
+
+    <script>
+        function openLink() {
+            let url = document.getElementById("linkInput").value.trim();
+
+            if (url === "") {
+                alert("Please enter a link");
+                return;
+            }
+
+            // Open exactly what the user typed
+            window.location.href = url;
+        }
+    </script>
+
+</body>
+</html>
